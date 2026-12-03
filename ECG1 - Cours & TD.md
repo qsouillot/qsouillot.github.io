@@ -5,5 +5,5 @@ nav_order: 2
 ---
 
 
-# Chapitre 1 : raisonnements mathématiques
-Cours
+**Chapitre 1 : raisonnements mathématiques**
+[Cours]{} et TD
