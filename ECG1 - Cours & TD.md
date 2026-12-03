@@ -6,4 +6,4 @@ nav_order: 2
 
 
 **Chapitre 1 : raisonnements mathématiques** <br>
-[Cours]{/assets/cours/Ch1 - Raisonnements_e.pdf} et TD
+[Cours](/assets/cours/Ch1 - Raisonnements_e.pdf) et TD
