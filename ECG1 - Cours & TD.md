@@ -33,5 +33,5 @@ nav_order: 2
 [Cours](/assets/cours/Ch9 - Suites_e.pdf) et [TD](/assets/TD/Ch9 - TD_indic.pdf)
 
 **Chapitre 10 : limites et continuité en un point** <br>
-[Cours](/assets/cours/Ch10 - Limites et continuité_e.pdf) et [TD](/assets/TD/Ch10 - TD_indic.pdf)
+[Cours](/assets/cours/Ch10 - Limites et continuité_e.pdf) et [TD](/assets/TD/Ch10_11 - TD_indic.pdf)
 
