@@ -9,7 +9,7 @@ Voici ci-dessous quelques documents à destination des étudiants en MPSI du lyc
 DS5 du 12/12/26 <br>
 [Sujet et corrigé à venir]
 
-Décomposition d'une permutation en produit de cycles à supports disjoints (existence)
+Décomposition d'une permutation en produit de cycles à supports disjoints (existence)<br>
 [Preuve](/assets/mpsi/decomp_perm.pdf)
 
 Fiche d'exercices divers - Jusqu'au 11/12/26 <br>
