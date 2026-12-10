@@ -8,7 +8,7 @@ TP1 - Introduction <br>
 [TP1](/assets/TP/TP1 - Intro.pdf) [Exercices sur les boucles](/assets/Exos_boucles.pdf)
 
 TP2 - Les listes <br>
-[TP2] [Cours](/assets/TP/Algo_listes_e.pdf) [Diapo recherche dichotomique](/assets/TP/Recherche_dichotomique_beamer v2.pdf.)
+[TP2] - [Cours](/assets/TP/Algo_listes_e.pdf) - [Diapo recherche dichotomique](/assets/TP/Recherche_dichotomique_beamer v2.pdf.)
 
 TP3 - Représentations des fonctions
 [TP3](/assets/TP/TP3 - Représentations graphiques.pdf)
