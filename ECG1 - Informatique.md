@@ -10,11 +10,14 @@ TP1 - Introduction <br>
 TP2 - Les listes <br>
 [TP2] - [Cours](/assets/TP/Algo_listes_e.pdf) - [Diapo recherche dichotomique](/assets/TP/Recherche_dichotomique_beamer v2.pdf.)
 
-TP3 - Représentations des fonctions
+TP3 - Représentations des fonctions <br>
 [TP3](/assets/TP/TP3 - Représentations graphiques.pdf)
 
-TP4 - Calcul matriciel
+TP4 - Calcul matriciel <br>
 [TP4](/assets/TP4/TP4 - Calcul matriciel.pdf) [Fiche Numpy](assets/pdf/Fiche Numpy V2.pdf)
 
-TP5 - Suites réelles
+TP5 - Suites réelles <br>
 [TP5](/assets/TP5 - Suites.pdf)
+
+
+_La suite est à venir_
