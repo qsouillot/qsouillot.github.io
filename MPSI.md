@@ -16,7 +16,7 @@ Fiche d'exercices divers - Jusqu'au 14/12/26 <br>
 [Fiche](/assets/mpsi/fiche_exercices.pdf)
 
 Interrogation 2 : suites, structures algébriques, et calcul matriciel <br>
-[Sujet](/assets/mpsi/int2.pdf) - [Corrigé à venir]
+[Sujet](/assets/mpsi/int2.pdf) - [Corrigé](/assets/mpsi/Int2_corr.pdf)
 
 Interrogation 1 : suites et structures algébriques <br>
 [Sujet](/assets/mpsi/int1.pdf) - [Corrigé](/assets/mpsi/int1_corr.pdf)
