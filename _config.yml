@@ -6,3 +6,5 @@ plugins:
 search_enabled: false
 exclude:
   - README.md
+ga_tracking: G-6V26HYLPB1
+ga_tracking_anonymize_ip: true
