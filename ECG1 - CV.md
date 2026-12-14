@@ -25,8 +25,8 @@ nav_order: 6
 
 ## Formation
 
-- **Agrégation externe de mathématiques** : 2019 (rang approximatif : fin du premier tiers)
+- **Agrégation externe** : 2019 (rang approximatif : fin du premier tiers)
 - **Master de mathématiques** : 2016-2018,  université Pierre et Marie Curie (désormais Sorbonne Université, Paris, France)
   - **M2 probabilités et modèles aléatoires**. Mémoire de M2 : [cliquer ici](Memoire_M2.pdf)
-- **CAPES externe de mathématique** : 2015 (rang approximatif : premier centile)
+- **CAPES externe** : 2015 (rang approximatif : premier centile)
 - **L3 de mathématiques** : 2014-2015, université de La Réunion
