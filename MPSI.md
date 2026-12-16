@@ -6,7 +6,7 @@ nav_order: 5
 
 Voici ci-dessous quelques documents à destination des étudiants en MPSI du lycée Leconte de Lisle, à l'occasion de mon remplacement entre novembre et décembre 2026.
 
-DM3 à rendre le 25/01/26
+DM3 à rendre le 25/01/26 <br>
 [Sujet](/assets/mpsi/DM3_mpsi.pdf) - [Sources + corrigé à venir]
 
 DS5 du 12/12/26 <br>
