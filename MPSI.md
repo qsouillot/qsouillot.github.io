@@ -15,7 +15,7 @@ DS5 du 12/12/26 <br>
 Décomposition d'une permutation en produit de cycles à supports disjoints (existence)<br>
 [Preuve](/assets/mpsi/decomp_perm.pdf)
 
-Fiche d'exercices divers - Jusqu'au 14/12/26 <br>
+Fiche d'exercices divers - Jusqu'au 16/12/26 <br>
 [Fiche](/assets/mpsi/fiche_exercices.pdf)
 
 Interrogation 3 : structures algébriques, calcul matriciel, groupe symétrique et dénombrement <br>
