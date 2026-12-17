@@ -19,7 +19,7 @@ Fiche d'exercices divers - Jusqu'au 16/12/26 <br>
 [Fiche](/assets/mpsi/fiche_exercices.pdf)
 
 Interrogation 3 : structures algébriques, calcul matriciel, groupe symétrique et dénombrement <br>
-[Sujet à venir] - [Corrigé à venir]
+[Sujet](/assets/mpsi/Int3.pdf) - [Corrigé à venir]
 
 Interrogation 2 : suites, structures algébriques, et calcul matriciel <br>
 [Sujet](/assets/mpsi/int2.pdf) - [Corrigé](/assets/mpsi/Int2_corr.pdf)
