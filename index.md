@@ -16,6 +16,6 @@ Pour toute question ou coquille à signaler dans les documents présents ici, ou
 
 
 <figure style="text-align: center;">
-  <img src="{{ '/photos/gb.jpg' | relative_url }}" alt="Lever de soleil derrière un sommet rocheux" width="400">
+  <img src="{{ '/photos/gb.jpg' | relative_url }}" alt="Lever de soleil derrière un sommet rocheux" width="500">
   <figcaption>Le Piton des Neiges depuis le Grand Bénare</figcaption>
 </figure>
