@@ -14,4 +14,7 @@ Pour toute question ou coquille à signaler dans les documents présents ici, ou
 
 
 
-![Le Piton des Neiges depuis le Grand Bénare]({{ '/images/gb.jpg'}})
+<figure style="text-align: center;">
+  <img src="{{ '/assets/images/photo.jpg' | relative_url }}" alt="Lever de soleil derrière un sommet rocheux" width="400">
+  <figcaption>Le Piton des Neiges depuis le Grand Bénare</figcaption>
+</figure>
