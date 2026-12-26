@@ -12,9 +12,10 @@ Pour toute question ou coquille à signaler dans les documents présents ici, ou
 
 [monprenom] [dot] [monnom] [at] hotmail [dot] fr
 
+<br>
 
 
 <figure style="text-align: center;">
-  <img src="{{ '/images/gb.jpg' | relative_url }}" alt="Lever de soleil derrière un sommet rocheux" width="400">
+  <img src="{{ '/photos/gb.jpg' | relative_url }}" alt="Lever de soleil derrière un sommet rocheux" width="400">
   <figcaption>Le Piton des Neiges depuis le Grand Bénare</figcaption>
 </figure>
