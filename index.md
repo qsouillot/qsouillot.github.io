@@ -12,3 +12,6 @@ Pour toute question ou coquille à signaler dans les documents présents ici, ou
 
 [monprenom] [dot] [monnom] [at] hotmail [dot] fr
 
+
+
+![Le Piton des Neiges depuis le Grand Bénare]({{ '/assets/images/gb.jpg'}})
