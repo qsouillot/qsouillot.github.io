@@ -14,4 +14,4 @@ Pour toute question ou coquille à signaler dans les documents présents ici, ou
 
 
 
-![Le Piton des Neiges depuis le Grand Bénare]({{ '/assets/images/gb.jpg'}})
+![Le Piton des Neiges depuis le Grand Bénare]({{ '/images/gb.jpg'}})
